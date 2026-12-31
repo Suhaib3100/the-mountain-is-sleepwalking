@@ -1,0 +1,227 @@
+{
+ "alp": {
+  "from": "aerial_grass_rock",
+  "wide": 15,
+  "mean": [
+   0.1705,
+   0.1228,
+   0.0283
+  ]
+ },
+ "bark": {
+  "from": "pine_bark",
+  "wide": 2,
+  "mean": [
+   0.1384,
+   0.089,
+   0.0539
+  ]
+ },
+ "blocks": {
+  "from": "marble_cliff_06",
+  "wide": 8.14,
+  "mean": [
+   0.3214,
+   0.2214,
+   0.137
+  ]
+ },
+ "cliff": {
+  "from": "marble_cliff_05",
+  "wide": 20,
+  "mean": [
+   0.2999,
+   0.2714,
+   0.235
+  ]
+ },
+ "face": {
+  "from": "rock_face_03",
+  "wide": 2.7,
+  "mean": [
+   0.232,
+   0.1454,
+   0.0837
+  ]
+ },
+ "far": {
+  "from": "aerial_rocks_02",
+  "wide": 50,
+  "mean": [
+   0.1726,
+   0.1221,
+   0.0519
+  ]
+ },
+ "floor": {
+  "from": "forest_leaves_04",
+  "wide": 1.5,
+  "mean": [
+   0.2398,
+   0.1287,
+   0.056
+  ]
+ },
+ "hbeam": {
+  "from": "rough_wood",
+  "wide": 0.5,
+  "mean": [
+   0.1532,
+   0.1287,
+   0.101
+  ]
+ },
+ "hcobble": {
+  "from": "cobblestone_floor_04",
+  "wide": 1.5,
+  "mean": [
+   0.2814,
+   0.2299,
+   0.151
+  ]
+ },
+ "hlime": {
+  "from": "worn_mossy_plasterwall",
+  "wide": 1.8,
+  "mean": [
+   0.2426,
+   0.222,
+   0.1832
+  ]
+ },
+ "hplanks": {
+  "from": "weathered_brown_planks",
+  "wide": 1.8,
+  "mean": [
+   0.1211,
+   0.0746,
+   0.0449
+  ]
+ },
+ "hrubble": {
+  "from": "plaster_stone_wall_02",
+  "wide": 2.12,
+  "mean": [
+   0.2943,
+   0.2394,
+   0.1783
+  ]
+ },
+ "hshakes": {
+  "from": "roof_slates_02",
+  "wide": 3,
+  "mean": [
+   0.2923,
+   0.2495,
+   0.1908
+  ]
+ },
+ "hslate": {
+  "from": "grey_roof_tiles_02",
+  "wide": 1.5,
+  "mean": [
+   0.1944,
+   0.2012,
+   0.1993
+  ]
+ },
+ "hstone": {
+  "from": "castle_wall_varriation",
+  "wide": 2,
+  "mean": [
+   0.2669,
+   0.2322,
+   0.1628
+  ]
+ },
+ "meadow": {
+  "from": "leafy_grass",
+  "wide": 2,
+  "mean": [
+   0.3195,
+   0.2357,
+   0.106
+  ]
+ },
+ "moss": {
+  "from": "brown_mud_leaves_01",
+  "wide": 1.3,
+  "mean": [
+   0.1389,
+   0.0999,
+   0.0376
+  ]
+ },
+ "mossrock": {
+  "from": "mossy_rock",
+  "wide": 3,
+  "mean": [
+   0.1659,
+   0.1586,
+   0.1032
+  ]
+ },
+ "mossy": {
+  "from": "mossy_rock",
+  "wide": 3,
+  "mean": [
+   0.1659,
+   0.1586,
+   0.1032
+  ]
+ },
+ "pebbles": {
+  "from": "ganges_river_pebbles",
+  "wide": 2.16,
+  "mean": [
+   0.2333,
+   0.1964,
+   0.1557
+  ]
+ },
+ "scree": {
+  "from": "gray_rocks",
+  "wide": 1.8,
+  "mean": [
+   0.1976,
+   0.174,
+   0.137
+  ]
+ },
+ "slab": {
+  "from": "aerial_rocks_02",
+  "wide": 50,
+  "mean": [
+   0.1726,
+   0.1221,
+   0.0519
+  ]
+ },
+ "snow": {
+  "from": "snow_02",
+  "wide": 2,
+  "mean": [
+   0.3791,
+   0.3786,
+   0.3886
+  ]
+ },
+ "wall": {
+  "from": "castle_wall_slates",
+  "wide": 2.5,
+  "mean": [
+   0.278,
+   0.2298,
+   0.1527
+  ]
+ },
+ "wet": {
+  "from": "dark_rock_02",
+  "wide": 2,
+  "mean": [
+   0.0434,
+   0.0346,
+   0.0255
+  ]
+ }
+}

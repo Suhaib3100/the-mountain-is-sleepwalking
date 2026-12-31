@@ -1,0 +1,101 @@
+{
+ "about": "fir-near.bin = vertices, then indices (uint16, triangles, point at vertex 0 of the file). Metres, y up, foot of the trunk at 0,0,0. Draw two-sided, do not turn the normals of back sides.",
+ "vertices": {
+  "offset": 0,
+  "count": 8925,
+  "stride": 28
+ },
+ "indices": {
+  "offset": 249900,
+  "count": 20811,
+  "type": "uint16"
+ },
+ "attributes": {
+  "position": {
+   "offset": 0,
+   "type": "float32",
+   "size": 3
+  },
+  "normal": {
+   "offset": 12,
+   "type": "int8",
+   "size": 3,
+   "normalized": true,
+   "note": "bent outwards from the crown; trunk: real"
+  },
+  "uv": {
+   "offset": 16,
+   "type": "float32",
+   "size": 2,
+   "note": "v = 0 is the first row of the picture (no flip); bark runs out of 0..1 in v: wrap T must be REPEAT, wrap S CLAMP"
+  },
+  "data": {
+   "offset": 24,
+   "type": "uint8",
+   "size": 4,
+   "normalized": true,
+   "note": "x: open to the sky 0..1 (inside of the crown dark); y: sway 0..1 (0 at the trunk, tips of long branches 1); z: 1 bark, 0 needles; w: a number for each branch (phase of the wind, small change of colour)"
+  }
+ },
+ "textures": {
+  "colour": "fir-near.webp",
+  "normal": "fir-near-n.webp",
+  "size": 1024,
+  "cutoff": 0.5,
+  "note": "Load with premultiplyAlpha none. Colour sRGB + cut-out. Normal: x right and y up in the picture = tangent space with T along u and B against v (r*2-1, g*2-1, z = sqrt(1-x*x-y*y)); blue: open to the sky inside the branch (half of it is already in the colour). A card seen nearly from its edge shows streaks: multiply alpha by smoothstep(0.1, 0.4, abs(dot(flat normal, direction to the eye))). Mipmaps thin the needles out: multiply alpha by 1 + 0.25 * mip level before the cut."
+ },
+ "meanNote": "trees.*.mean: mean linear colour of the sprays (2.2)",
+ "bark": {
+  "metresPerRepeat": 4
+ },
+ "trees": {
+  "tall": {
+   "height": 18.82,
+   "radius": 3.57,
+   "crownFrom": 5.6,
+   "mean": [
+    0.0977,
+    0.1255,
+    0.0377
+   ],
+   "lods": [
+    {
+     "first": 0,
+     "count": 7602,
+     "needles": 1506,
+     "triangles": 2534
+    },
+    {
+     "first": 7602,
+     "count": 2562,
+     "needles": 7944,
+     "triangles": 854
+    }
+   ]
+  },
+  "young": {
+   "height": 8.72,
+   "radius": 2.86,
+   "crownFrom": 0.5,
+   "mean": [
+    0.0589,
+    0.0739,
+    0.0229
+   ],
+   "lods": [
+    {
+     "first": 10164,
+     "count": 8082,
+     "needles": 11022,
+     "triangles": 2694
+    },
+    {
+     "first": 18246,
+     "count": 2565,
+     "needles": 18399,
+     "triangles": 855
+    }
+   ]
+  }
+ }
+}

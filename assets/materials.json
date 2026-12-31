@@ -1,0 +1,18 @@
+{
+  "about": "ONE set of materials for the whole game (chosen by LANDS-A for the land and LANDS-B for the giant). Layer number = place in this list, for ever: only add at the end. All from polyhaven.com, CC0, 2k. size: metres one picture covers in reality; on him and on the mountains show the ones marked far a second time, 5 to 8 times larger. Maps to pack: colour (rgb) + height (a), and normal (gl) xy + roughness + occlusion (from <id>_diff, _disp, _nor_gl, _arm).",
+  "layers": [
+    { "name": "cliff",   "id": "marble_cliff_05",       "size": 20,  "for": "bare grey cliff with cracks: his body, the high mountains (far)" },
+    { "name": "slab",    "id": "aerial_rocks_02",       "size": 50,  "for": "large slabs with moss in the joints, seen from the air: his body from afar, cliffs of the valley (far)" },
+    { "name": "face",    "id": "rock_face_03",          "size": 2.7, "for": "rock at arm's length: ledges, boulders, his skin near the climber" },
+    { "name": "mossy",   "id": "mossy_rock",            "size": 3,   "for": "rock with moss and lichen: shaded sides, ledges, ruins" },
+    { "name": "wet",     "id": "dark_rock_02",          "size": 2,   "for": "black rock beside water: does not hold the hook" },
+    { "name": "scree",   "id": "gray_rocks",            "size": 1.8, "for": "loose stones: gullies, rubble, the river bank" },
+    { "name": "moss",    "id": "brown_mud_leaves_01",   "size": 1.3, "for": "earth with moss: soft ground on ledges" },
+    { "name": "floor",   "id": "forest_leaves_04",      "size": 1.5, "for": "forest floor under firs: needles, small wood" },
+    { "name": "meadow",  "id": "leafy_grass",           "size": 2,   "for": "short grass near the eye" },
+    { "name": "alp",     "id": "aerial_grass_rock",     "size": 15,  "for": "meadow and stones seen from the air (far)" },
+    { "name": "snow",    "id": "snow_02",               "size": 2,   "for": "snow near the eye, its large shapes come from the land itself" },
+    { "name": "pebbles", "id": "ganges_river_pebbles",  "size": 2.2, "for": "river bed and banks" },
+    { "name": "bark",    "id": "pine_bark",             "size": 2,   "for": "trunks, roots, logs" }
+  ]
+}
